@@ -1,5 +1,15 @@
-.items-grid {
+article{
 	margin: 100px 10px;
+}
+
+.result-info {
+	color: #565959;
+	font-size: 14px;
+	margin: 2px 0px 10px 0px;
+	overflow: hidden;
+}
+
+.items-grid {
 	display: grid;
 	grid-template-columns: 1fr 1fr 1fr;
 	column-gap: 15px;
@@ -18,7 +28,6 @@
 	display: flex;
 	justify-content: center;
 	background-color: #F5F5F5;
-	/* ??????????????????????????????????????*/
 	aspect-ratio: 1.4/2;
 	overflow: hidden;
 }
